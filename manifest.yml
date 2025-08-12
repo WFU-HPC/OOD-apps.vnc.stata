@@ -1,0 +1,13 @@
+---
+name: Stata
+category: Interactive Apps
+subcategory: "01. Math and Statistics"
+role: batch_connect
+description: |
+  This app will launch a [Stata] GUI on the [DEAC cluster]. You will be able to interact with the Stata GUI 
+  through a VNC session. **Stata licensing is restricted to only ONE session at a time!**
+
+  [Stata]: https://www.stata.com/
+  [DEAC cluster]: https://is.wfu.edu/high-performance-computing/
+tile:
+  sub_caption: ""
